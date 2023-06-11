@@ -26,9 +26,9 @@ Para entender melhor a função de cada uma das pages observe a tabela de respon
 | [Login](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/blob/main/src/app/Pages/Login.js) | A partir do momento em que o usuário é cadastrado no sistema, será possível realizar o login com e-mail e senha para ter acesso ao sistema (um token será resgatado).|
 | [Home](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/blob/main/src/app/Pages/Home.js) | A partir do momento em que o login é validado, o usuário é redirecionado para a página home aonde ele poderá navegar por todo o sistema e executar suas atividades principais. |
 | [ListaCarteiras](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/blob/main/src/app/Pages/ListaCarteiras.js) | Página onde será alocado os histórico de todos os ativos escolhidos por um usuário. |
-| [NovoAtivo]() | Página onde o usuário poderá adicionar novos ativos(ações). |
-| [Quiz]() | Modal utilizado para explicar conceitos básicos de investimento para novos usuários(análise de perfil do investidor).|
-| Relatório | Página responsável por gerar relatório de um ativo específico. |
+| [NovoAtivo](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/blob/main/src/app/Pages/NovoAtivo.js) | Página onde o usuário poderá adicionar novos ativos(ações). |
+| [Quiz](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/blob/main/src/app/Pages/Quiz.js) | Modal utilizado para explicar conceitos básicos de investimento para novos usuários(análise de perfil do investidor).|
+| [Relatório](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/blob/main/src/app/Pages/Relatorio.js) | Página responsável por gerar relatório de um ativo específico. |
 
 Para entender melhor a função de cada um desses módulos observe a tabela de responsabilidades abaixo:
 
@@ -57,12 +57,12 @@ Para entender melhor a função de cada um desses módulos observe a tabela de r
 
 | Módulo | Responsabilidade |
 | ------ | ------ |
-| Server | Arquivo responsável por inicializar o back-end, se conectar com o banco de dados e integrar as rotas. O app utiliza express.js como framework e mongoDB como banco de dados noSQL.|
-| Routes | Pasta responsável por armazenar as rotas que fazem integração com os controllers para realizar as atividades necessárias. |
-| AtivosController | Módulo responsável por interagir com os arquivos de modelo da aplicação, especificamente, com o Model Ativo com o objetivo de gerenciar os ativos presentes na carteira dos usuários cadastrados no sistema. |
-| UsuariosController | Módulo responsável por interagir com os arquivos de modelo da aplicação, especificamente, com o Model Usuário com o objetivo de cadastrar um novo cliente ao sistema. |
-| Ativo | Representa a entidade Ativo no banco de dados. |
-| Usuarios | Representa a entidade Usuario no banco de dados. | 
+| [Server](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/blob/main/backend/app.js) | Arquivo responsável por inicializar o back-end, se conectar com o banco de dados e integrar as rotas. O app utiliza express.js como framework e mongoDB como banco de dados noSQL.|
+| [Routes](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/tree/main/backend/routes) | Pasta responsável por armazenar as rotas que fazem integração com os controllers para realizar as atividades necessárias. |
+| [AtivosController](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/tree/main/backend/bin) | Módulo responsável por interagir com os arquivos de modelo da aplicação, especificamente, com o Model Ativo com o objetivo de gerenciar os ativos presentes na carteira dos usuários cadastrados no sistema. |
+| [UsuariosController](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/tree/main/backend/bin) | Módulo responsável por interagir com os arquivos de modelo da aplicação, especificamente, com o Model Usuário com o objetivo de cadastrar um novo cliente ao sistema. |
+| [Ativo](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/blob/main/backend/models/ativos.js) | Representa a entidade Ativo no banco de dados. |
+| [Usuarios](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/blob/main/backend/models/ativos.js) | Representa a entidade Usuario no banco de dados. | 
 
 ## Diagramas de Comunicação
 
