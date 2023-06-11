@@ -45,3 +45,10 @@ Para entender melhor a função de cada um desses módulos observe a tabela de r
 | [ModalCadastro](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/blob/main/src/app/components/ModalCadastro.jsx) |  Componente responsável por realizar o pop-up de cadastro |
 | [NavBar](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/blob/main/src/app/components/NavBar.js) | Componente responsável por representar o menu da aplicação  |
 | [ValuePanel](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/blob/main/src/app/components/ValuePanel.js) | Componente responsável por representar o painel de valores  |
+
+
+## Back-End
+
+O diagrama abaixo representa a parte do back-end da plataforma web de monitoramento de investimentos YJL Stock Monitoring:
+
+![MicrosoftTeams-image (1)](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/assets/78915531/cdd5ed93-5717-43a9-8ea4-ef92fe5b12ee)
