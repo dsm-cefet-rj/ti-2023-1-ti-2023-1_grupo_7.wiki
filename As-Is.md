@@ -16,7 +16,7 @@ O projeto do grupo YJL Stock Monitoring utiliza um estilo arquitetural baseado e
 
 O diagrama abaixo representa a parte do front-end da plataforma web de monitoramento de investimentos YJL Stock Monitoring:
 
-![MicrosoftTeams-image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/assets/78915531/26557491-9f17-48f0-8c86-a7aff258f535)
+![MicrosoftTeams-image](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/assets/78915531/69c2b7e0-e924-4a81-966b-114add802de9)
 
 Para entender melhor a função de cada um desses módulos observe a tabela de responsabilidades abaixo:
 
