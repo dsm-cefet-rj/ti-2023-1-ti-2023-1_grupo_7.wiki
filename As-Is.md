@@ -52,10 +52,5 @@ Para entender melhor a função de cada um desses módulos observe a tabela de r
 | [NavBar](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/blob/main/src/app/components/NavBar.js) | Componente responsável por representar o menu da aplicação.  |
 | [ValuePanel](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/blob/main/src/app/components/ValuePanel.js) | Componente responsável por representar o painel de valores.  |
 
-## Diagrama completo
-
-O diagrama a seguir apresenta a estrutura completa da aplicação. A interação entre o Front-end e o Back-end ocorre por meio de requisições HTTP. Essas requisições são iniciadas pelos componentes localizados dentro das Pages.
-![MicrosoftTeams-image (2)](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/assets/78915531/c56ac433-3ec6-40c5-990f-8b6c42c5b6b0)
-
 
 
