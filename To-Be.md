@@ -30,3 +30,9 @@ Para entender melhor a função de cada um desses módulos observe a tabela de r
 | [Ativo](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/blob/main/backend/models/ativos.js) | Representa a entidade Ativo no banco de dados. |
 | [Usuarios](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/blob/main/backend/models/ativos.js) | Representa a entidade Usuario no banco de dados. | 
 
+## Diagrama de Classe
+
+O diagrama de classe abaixo representa as classes PerfilInvestidor, MaiorRisco e Investidor com a sua respectiva herança:  
+
+![MicrosoftTeams-image (2)](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/assets/78915531/ebfd30f2-1a09-4cd6-9195-c0081b1bcdcc)
+
