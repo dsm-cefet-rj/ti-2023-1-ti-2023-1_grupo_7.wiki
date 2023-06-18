@@ -64,12 +64,6 @@ Para entender melhor a função de cada um desses módulos observe a tabela de r
 | [Ativo](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/blob/main/backend/models/ativos.js) | Representa a entidade Ativo no banco de dados. |
 | [Usuarios](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/blob/main/backend/models/ativos.js) | Representa a entidade Usuario no banco de dados. | 
 
-## Diagramas de Comunicação
-
-Os diagramas de comunicação abaixo têm como objetivo mostrar como os objetos interagem para executar o comportamento de um caso de uso específico. Os casos de uso escolhidos nos diagramas abaixo são "Cadastrar um novo usuário" e "Adicionar novo ativo na carteira".
-
-![gilmar01](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/assets/78915531/aed08447-9401-4eeb-af5e-b8570b1d76c1)
-![gilmar02](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/assets/78915531/37e7a474-6ea3-4919-9b14-0a3bf9c668fe)
 
 ## Diagrama completo
 
