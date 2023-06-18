@@ -46,18 +46,6 @@ Para entender melhor a função de cada um desses módulos observe a tabela de r
 | [NavBar](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/blob/main/src/app/components/NavBar.js) | Componente responsável por representar o menu da aplicação.  |
 | [ValuePanel](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/blob/main/src/app/components/ValuePanel.js) | Componente responsável por representar o painel de valores.  |
 
-Para entender melhor a função de cada um desses módulos observe a tabela de responsabilidades abaixo:
-
-| Módulo | Responsabilidade |
-| ------ | ------ |
-| [Server](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/blob/main/backend/app.js) | Arquivo responsável por inicializar o back-end, se conectar com o banco de dados e integrar as rotas. O app utiliza express.js como framework e mongoDB como banco de dados noSQL.|
-| [Routes](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/tree/main/backend/routes) | Pasta responsável por armazenar as rotas que fazem integração com os controllers para realizar as atividades necessárias. |
-| [AtivosController](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/tree/main/backend/bin) | Módulo responsável por interagir com os arquivos de modelo da aplicação, especificamente, com o Model Ativo com o objetivo de gerenciar os ativos presentes na carteira dos usuários cadastrados no sistema. |
-| [UsuariosController](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/tree/main/backend/bin) | Módulo responsável por interagir com os arquivos de modelo da aplicação, especificamente, com o Model Usuário com o objetivo de cadastrar um novo cliente ao sistema. |
-| [Ativo](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/blob/main/backend/models/ativos.js) | Representa a entidade Ativo no banco de dados. |
-| [Usuarios](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/blob/main/backend/models/ativos.js) | Representa a entidade Usuario no banco de dados. | 
-
-
 ## Diagrama completo
 
 O diagrama a seguir apresenta a estrutura completa da aplicação. A interação entre o Front-end e o Back-end ocorre por meio de requisições HTTP. Essas requisições são iniciadas pelos componentes localizados dentro das Pages.
