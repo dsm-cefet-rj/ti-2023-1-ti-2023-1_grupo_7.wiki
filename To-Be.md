@@ -17,9 +17,9 @@ Logo abaixo pode-se visualizar o diagrama da arquitetura To Be:
 
 O diagramas abaixo representam a parte do back-end da plataforma web de monitoramento de investimentos YJL Stock Monitoring:
 
-![MicrosoftTeams-image (1)](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/assets/78915531/cdd5ed93-5717-43a9-8ea4-ef92fe5b12ee)
+![MicrosoftTeams-image (3)](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/assets/78915531/38b5f130-c073-46c6-bfa7-fe03bc061dbf)
 
-![MicrosoftTeams-image (2)](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/assets/78915531/4b1dd9b0-355a-410d-bc53-9140d2b99989)
+![MicrosoftTeams-image (1)](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/assets/78915531/cdd5ed93-5717-43a9-8ea4-ef92fe5b12ee)
 
 Para entender melhor a função de cada um desses módulos observe a tabela de responsabilidades abaixo:
 
