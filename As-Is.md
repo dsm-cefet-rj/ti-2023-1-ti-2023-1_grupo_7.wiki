@@ -30,6 +30,12 @@ Para entender melhor a função de cada uma das pages observe a tabela de respon
 | [Quiz](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/blob/main/src/app/Pages/Quiz.js) | Modal utilizado para explicar conceitos básicos de investimento para novos usuários(análise de perfil do investidor).|
 | [Relatório](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/blob/main/src/app/Pages/Relatorio.js) | Página responsável por gerar relatório de um ativo específico. |
 
+## Back-end
+
+O diagrama abaixo representa o back-end da aplicação:
+
+![MicrosoftTeams-image (3)](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_7/assets/78915531/b3fed372-3212-4f5e-8c37-af51143794cd)
+
 Para entender melhor a função de cada um desses módulos observe a tabela de responsabilidades abaixo:
 
 | Componentes  | Responsabilidades |
